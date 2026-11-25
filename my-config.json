@@ -1,4 +1,5 @@
 {
+  "delay": 2000,
  "crawl": {
   "enable": true,
   "exclude": "",
