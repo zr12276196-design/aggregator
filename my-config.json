@@ -1,5 +1,5 @@
 {
-  "delay": 300,
+  "delay": 800,
   "crawl": {
     "enable": true,
     "exclude": "",
@@ -239,45 +239,6 @@
       "name": "ermaozi",
       "subscribe": [
         "https://blog.ermao.net/sub/clash/ermao.net"
-      ],
-      "domain": "",
-      "enable": true,
-      "rename": "",
-      "include": "日本|东京|大阪|Japan|JP|香港|Hong Kong|HK|台湾|Taiwan|TW|新加坡|Singapore|SG|韩国|首尔|Korea|KR|泰国|THA|美国|USA|德国|DE|意大利|ITA|俄罗斯|RUS",
-      "exclude": "",
-      "push_to": [
-        "free"
-      ],
-      "ignore_default_exclude": true,
-      "check_alive": true,
-      "max_rate": 2.5,
-      "count": 2,
-      "coupon": "",
-      "require_tls": false,
-      "renew": {
-        "accounts": [
-          {
-            "email": "",
-            "password": "",
-            "ticket": {
-              "enable": true,
-              "auto_reset": false,
-              "subject": "",
-              "message": "",
-              "level": 1
-            }
-          }
-        ],
-        "plan_id": 3,
-        "package": "",
-        "method": 1,
-        "coupon_code": ""
-      }
-    },
-    {
-      "name": "snakem982",
-      "subscribe": [
-        "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml"
       ],
       "domain": "",
       "enable": true,
